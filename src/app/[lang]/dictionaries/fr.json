@@ -1,0 +1,275 @@
+{
+  "skip": "Aller au contenu",
+  "nav": {
+    "language": "Langue",
+    "admin": "Connexion équipe",
+    "treatments": "Soins",
+    "team": "Nos dentistes",
+    "appointment": "Rendez-vous",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Notice de confidentialité (espace réservé)",
+    "demo": "Smile Studio est une démo de portfolio. Dentistes, prix et règles de remboursement sont fictifs."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "invalid": "E-mail ou mot de passe incorrect.",
+    "demoHint": "Comptes démo : owner@dentalshow.demo ou reception@dentalshow.demo, mot de passe demo1234"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "body": "Votre message",
+    "bodyHint": "Au moins 10 caractères.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi…",
+    "privacy": "Nous gardons votre nom, e-mail et message uniquement pour vous répondre.",
+    "thanksTitle": "Merci !",
+    "thanks": "Votre message est bien reçu. Nous répondons sous deux jours ouvrables.",
+    "lead": "Questions sur les horaires, les nouveaux patients ou une urgence. Pour un rendez-vous, utilisez Rendez-vous."
+  },
+  "conterr": {
+    "INVALID": "Vérifiez le formulaire : un nom, un e-mail valide, un sujet et un message d'au moins 10 caractères.",
+    "SPAM": "Votre message ressemble à du spam et n'a pas été envoyé.",
+    "TOO_MANY": "Trop de messages de cet e-mail aujourd'hui.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "messages": "Messages",
+      "activity": "Activité",
+      "signOut": "Se déconnecter",
+      "requests": "Demandes",
+      "treatments": "Soins",
+      "dentists": "Dentistes",
+      "closures": "Jours de fermeture"
+    },
+    "forbidden": "Vous n'avez pas accès à cette page.",
+    "done": "Enregistré.",
+    "save": "Enregistrer",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "open": "Ouvrir",
+    "empty": "Rien ici pour le moment.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Marquer traité",
+      "reopen": "Rouvrir"
+    },
+    "activity": {
+      "title": "Historique d'activité"
+    },
+    "errors": {
+      "INVALID": "Vérifiez la saisie.",
+      "NOT_FOUND": "Cet élément n'existe pas.",
+      "DUPLICATE": "Cela existe déjà.",
+      "SPAM": "Rejeté comme spam.",
+      "TOO_MANY": "Trop de demandes.",
+      "BAD_STATE": "Ce n'est pas possible dans l'état actuel.",
+      "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela.",
+      "PAST": "Ce jour est dans le passé.",
+      "BAD_DATE": "Ce jour n'est pas possible."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "new": "Nouvelles demandes",
+      "contacted": "Contactées",
+      "booked": "Planifiées",
+      "dentists": "Dentistes acceptant des patients",
+      "closures": "Prochains jours de fermeture"
+    },
+    "rq": {
+      "title": "Demandes de rendez-vous",
+      "status": {
+        "NEW": "Nouvelle",
+        "CONTACTED": "Contactée",
+        "BOOKED": "Planifiée",
+        "DECLINED": "Refusée"
+      },
+      "to": {
+        "CONTACTED": "Marquer comme contactée",
+        "BOOKED": "Marquer comme planifiée",
+        "DECLINED": "Refuser"
+      },
+      "statusLabel": "Statut",
+      "any": "n'importe quel dentiste"
+    },
+    "tm": {
+      "title": "Soins",
+      "new": "Ajouter un soin",
+      "nameEn": "Nom (anglais)",
+      "nameNl": "Nom (néerlandais)",
+      "nameFr": "Nom (français)",
+      "descEn": "Description (anglais)",
+      "descNl": "Description (néerlandais)",
+      "descFr": "Description (français)",
+      "category": "Catégorie de remboursement",
+      "min": "Prix dès (EUR)",
+      "max": "Prix jusqu'à (EUR)",
+      "minutes": "Minutes",
+      "active": "Dans la liste"
+    },
+    "dn": {
+      "title": "Dentistes",
+      "new": "Ajouter un dentiste",
+      "name": "Nom",
+      "roleEn": "Fonction (anglais)",
+      "roleNl": "Fonction (néerlandais)",
+      "roleFr": "Fonction (français)",
+      "bioEn": "Bio (anglais)",
+      "bioNl": "Bio (néerlandais)",
+      "bioFr": "Bio (français)",
+      "weekdays": "Travaille le",
+      "languages": "Parle",
+      "accepting": "Accepte de nouveaux patients",
+      "active": "Travaille ici"
+    },
+    "cl": {
+      "title": "Jours de fermeture",
+      "lead": "Les dimanches et jours fériés belges sont fermés automatiquement. Ajoutez ici d'autres jours de fermeture.",
+      "date": "Date",
+      "reason": "Raison",
+      "add": "Ajouter un jour de fermeture",
+      "remove": "Supprimer",
+      "affected": "Jour de fermeture ajouté. {n} demande(s) ouverte(s) concernaient ce jour et ont besoin d'un autre jour."
+    }
+  },
+  "meta": {
+    "homeTitle": "Smile Studio – cabinet dentaire à Malines",
+    "homeDesc": "Cabinet dentaire de démonstration : voyez si nous sommes ouverts, la fourchette de prix de chaque soin, ce que paie la mutuelle et demandez un rendez-vous.",
+    "treatmentsTitle": "Soins et prix – Smile Studio",
+    "treatmentsDesc": "Chaque soin avec sa fourchette de prix, sa durée et une estimation du reste à charge.",
+    "teamTitle": "Nos dentistes – Smile Studio",
+    "teamDesc": "Faites connaissance avec les dentistes, leurs jours de travail et les langues parlées.",
+    "appointmentTitle": "Demander un rendez-vous – Smile Studio",
+    "appointmentDesc": "Choisissez un soin, un jour et un moment. La réception confirme par téléphone ou e-mail."
+  },
+  "demoBanner": "Site de démonstration – cabinet fictif. Les demandes sont gratuites dans cette démo : personne ne vous appellera et aucun e-mail n'est envoyé.",
+  "privacy": {
+    "title": "Notice de confidentialité (espace réservé)",
+    "p1": "Ceci est un site de démonstration. Remplacez ce texte par votre véritable notice de confidentialité avant la mise en ligne.",
+    "p2": "Une demande de rendez-vous conserve votre nom, e-mail, téléphone et le soin, le jour et la remarque choisis, uniquement pour que la réception puisse répondre. Aucune donnée médicale n'est demandée. Les données de démo sont effacées lors de la réinitialisation.",
+    "p3": "Aucun cookie de suivi n'est utilisé et aucune donnée de paiement n'est collectée."
+  },
+  "day": {
+    "1": "Lundi",
+    "2": "Mardi",
+    "3": "Mercredi",
+    "4": "Jeudi",
+    "5": "Vendredi",
+    "6": "Samedi",
+    "7": "Dimanche"
+  },
+  "open": {
+    "now": "Ouvert maintenant",
+    "until": "jusqu'à {time}",
+    "closed": "Fermé maintenant",
+    "next": "Ouvre {when}",
+    "today": "aujourd'hui à {time}",
+    "on": "{day} à {time}",
+    "hoursTitle": "Horaires",
+    "hoursMonFri": "Du lundi au vendredi : 8 h–12 h 30 et 13 h 30–18 h",
+    "hoursSat": "Samedi : 9 h–13 h",
+    "hoursClosed": "Fermé le dimanche, les jours fériés et les jours de fermeture annoncés ci-dessous.",
+    "closures": "Fermé le"
+  },
+  "home": {
+    "kicker": "Cabinet dentaire · Malines",
+    "title": "Une visite sereine, un prix clair.",
+    "lead": "Voyez aujourd'hui si nous sommes ouverts, ce que coûte chaque soin et ce que paie la mutuelle. Demandez ensuite un jour qui convient à votre dentiste.",
+    "cta": "Demander un rendez-vous",
+    "ctaPrices": "Prix et remboursement",
+    "treatmentsTitle": "Soins courants",
+    "teamTitle": "Nos dentistes",
+    "why1": "Prix honnêtes",
+    "why1d": "Une fourchette de prix pour chaque soin, avant de réserver.",
+    "why2": "Estimation du remboursement",
+    "why2d": "Indiquez un âge et voyez ce que vous paierez probablement.",
+    "why3": "Le bon dentiste, le bon jour",
+    "why3d": "Vous ne pouvez demander que des jours où votre dentiste travaille et où nous sommes ouverts."
+  },
+  "tr": {
+    "title": "Soins et prix",
+    "lead": "Les prix sont des fourchettes, TVA comprise. Le prix final dépend de ce que nous constatons lors de la visite.",
+    "minutes": "environ {n} minutes",
+    "priceRange": "{min} à {max}",
+    "calcTitle": "Combien paierais-je ?",
+    "calcLead": "Un jeu de règles fictif pour la démo, pas les vrais tarifs nationaux.",
+    "calcTreatment": "Soin",
+    "calcAge": "Âge du patient",
+    "calcFund": "La mutuelle paie",
+    "calcYou": "Vous payez environ",
+    "calcInvalid": "Indiquez un âge de 0 à 110."
+  },
+  "cat": {
+    "PREVENTIVE": "Soins préventifs",
+    "RESTORATIVE": "Soins restaurateurs",
+    "ORTHO": "Orthodontie",
+    "COSMETIC": "Esthétique",
+    "rule": {
+      "PREVENTIVE": "Moins de 18 ans : remboursé en totalité. 18 ans et plus : la moitié, jusqu'à 30 €.",
+      "RESTORATIVE": "40 % à tout âge, jusqu'à 150 €.",
+      "ORTHO": "Moins de 15 ans : 60 %, jusqu'à 400 €. Sinon non remboursé.",
+      "COSMETIC": "Jamais remboursé."
+    }
+  },
+  "tm": {
+    "title": "Nos dentistes",
+    "lead": "Chaque dentiste travaille certains jours. Choisissez-en un lors de la demande, ou laissez la réception choisir.",
+    "days": "Travaille le",
+    "languages": "Parle",
+    "accepting": "Accepte de nouveaux patients",
+    "full": "N'accepte pas de nouveaux patients"
+  },
+  "lang": {
+    "en": "Anglais",
+    "nl": "Néerlandais",
+    "fr": "Français"
+  },
+  "ap": {
+    "title": "Demander un rendez-vous",
+    "lead": "Il s'agit d'une demande : la réception confirme l'heure exacte par téléphone ou e-mail.",
+    "treatment": "Soin",
+    "dentist": "Dentiste",
+    "anyDentist": "N'importe quel dentiste (la réception choisit)",
+    "date": "Jour",
+    "dateNote": "À partir de 2 jours, jusqu'à 60 jours. Fermé le dimanche, les jours fériés et les jours de fermeture.",
+    "part": "Moment de la journée",
+    "MORNING": "Matin",
+    "AFTERNOON": "Après-midi (pas le samedi)",
+    "note": "Quelque chose à savoir ? (facultatif, pas de détails médicaux)",
+    "name": "Nom complet",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "submit": "Envoyer la demande",
+    "submitting": "Envoi…",
+    "privacy": "Nous n'utilisons vos données que pour répondre à cette demande. N'écrivez pas de détails médicaux.",
+    "hp": "Laissez ce champ vide",
+    "thanksTitle": "Demande reçue",
+    "thanksText": "Merci. La réception confirmera votre rendez-vous par téléphone ou e-mail."
+  },
+  "aperr": {
+    "INVALID": "Vérifiez le formulaire : soin, jour, nom, e-mail et téléphone.",
+    "BAD_DATE": "Le cabinet est fermé ce jour-là, ou c'est trop tôt ou trop loin.",
+    "BAD_DAY_FOR_DENTIST": "Ce dentiste ne travaille pas ce jour-là. Choisissez un autre jour ou laissez la réception choisir.",
+    "NOT_ACCEPTING": "Ce dentiste n'accepte pas de nouveaux patients pour le moment.",
+    "BAD_PART": "Le samedi, nous ouvrons uniquement le matin.",
+    "DUPLICATE": "Vous avez déjà une demande ouverte pour ce soin. La réception vous contactera.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "TOO_MANY": "Trop de demandes pour cet e-mail aujourd'hui. Réessayez demain.",
+    "generic": "Une erreur est survenue. Réessayez."
+  }
+}

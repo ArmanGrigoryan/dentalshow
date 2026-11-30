@@ -1,0 +1,275 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "language": "Taal",
+    "admin": "Personeel",
+    "treatments": "Behandelingen",
+    "team": "Onze tandartsen",
+    "appointment": "Afspraak aanvragen",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacyverklaring (plaatshouder)",
+    "demo": "Smile Studio is een portfolio-demo. Tandartsen, prijzen en terugbetalingsregels zijn fictief."
+  },
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "home": "Terug naar home"
+  },
+  "login": {
+    "title": "Personeel inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "invalid": "Verkeerd e-mailadres of wachtwoord.",
+    "demoHint": "Demo-accounts: owner@dentalshow.demo of reception@dentalshow.demo, wachtwoord demo1234"
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "name": "Je naam",
+    "email": "E-mail",
+    "topic": "Onderwerp",
+    "body": "Je bericht",
+    "bodyHint": "Minstens 10 tekens.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bericht versturen",
+    "submitting": "Bezig met verzenden…",
+    "privacy": "We bewaren je naam, e-mail en bericht enkel om je te antwoorden.",
+    "thanksTitle": "Bedankt!",
+    "thanks": "Je bericht is binnen. We antwoorden binnen twee werkdagen.",
+    "lead": "Vragen over openingsuren, nieuwe patiënten of een noodgeval. Voor een afspraak gebruik je Afspraak aanvragen."
+  },
+  "conterr": {
+    "INVALID": "Controleer het formulier: een naam, een geldig e-mailadres, een onderwerp en een bericht van minstens 10 tekens.",
+    "SPAM": "Je bericht lijkt spam en werd niet verstuurd.",
+    "TOO_MANY": "Te veel berichten van dit e-mailadres vandaag.",
+    "generic": "Er ging iets mis. Probeer het opnieuw."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "messages": "Berichten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden",
+      "requests": "Aanvragen",
+      "treatments": "Behandelingen",
+      "dentists": "Tandartsen",
+      "closures": "Sluitingsdagen"
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina.",
+    "done": "Opgeslagen.",
+    "save": "Opslaan",
+    "create": "Maken",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "open": "Openen",
+    "empty": "Hier staat nog niets.",
+    "ms": {
+      "title": "Berichten",
+      "markHandled": "Markeer afgehandeld",
+      "reopen": "Heropenen"
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis"
+    },
+    "errors": {
+      "INVALID": "Controleer de invoer.",
+      "NOT_FOUND": "Dat item bestaat niet.",
+      "DUPLICATE": "Dat bestaat al.",
+      "SPAM": "Afgewezen als spam.",
+      "TOO_MANY": "Te veel aanvragen.",
+      "BAD_STATE": "Dat is niet mogelijk in de huidige toestand.",
+      "FORBIDDEN": "Dat mag je niet doen.",
+      "PAST": "Die dag ligt in het verleden.",
+      "BAD_DATE": "Die dag kan niet."
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "new": "Nieuwe aanvragen",
+      "contacted": "Gecontacteerd",
+      "booked": "Ingepland",
+      "dentists": "Tandartsen die patiënten aannemen",
+      "closures": "Komende sluitingsdagen"
+    },
+    "rq": {
+      "title": "Afspraakaanvragen",
+      "status": {
+        "NEW": "Nieuw",
+        "CONTACTED": "Gecontacteerd",
+        "BOOKED": "Ingepland",
+        "DECLINED": "Geweigerd"
+      },
+      "to": {
+        "CONTACTED": "Markeer als gecontacteerd",
+        "BOOKED": "Markeer als ingepland",
+        "DECLINED": "Weigeren"
+      },
+      "statusLabel": "Status",
+      "any": "eender welke tandarts"
+    },
+    "tm": {
+      "title": "Behandelingen",
+      "new": "Behandeling toevoegen",
+      "nameEn": "Naam (Engels)",
+      "nameNl": "Naam (Nederlands)",
+      "nameFr": "Naam (Frans)",
+      "descEn": "Beschrijving (Engels)",
+      "descNl": "Beschrijving (Nederlands)",
+      "descFr": "Beschrijving (Frans)",
+      "category": "Terugbetalingscategorie",
+      "min": "Prijs vanaf (EUR)",
+      "max": "Prijs tot (EUR)",
+      "minutes": "Minuten",
+      "active": "Op de lijst"
+    },
+    "dn": {
+      "title": "Tandartsen",
+      "new": "Tandarts toevoegen",
+      "name": "Naam",
+      "roleEn": "Functie (Engels)",
+      "roleNl": "Functie (Nederlands)",
+      "roleFr": "Functie (Frans)",
+      "bioEn": "Bio (Engels)",
+      "bioNl": "Bio (Nederlands)",
+      "bioFr": "Bio (Frans)",
+      "weekdays": "Werkt op",
+      "languages": "Spreekt",
+      "accepting": "Neemt nieuwe patiënten aan",
+      "active": "Werkt hier"
+    },
+    "cl": {
+      "title": "Sluitingsdagen",
+      "lead": "Zondagen en Belgische feestdagen zijn automatisch gesloten. Voeg hier andere sluitingsdagen toe.",
+      "date": "Datum",
+      "reason": "Reden",
+      "add": "Sluitingsdag toevoegen",
+      "remove": "Verwijderen",
+      "affected": "Sluitingsdag toegevoegd. {n} openstaande aanvra(a)g(en) waren voor die dag en hebben een andere dag nodig."
+    }
+  },
+  "meta": {
+    "homeTitle": "Smile Studio – tandartspraktijk in Mechelen",
+    "homeDesc": "Demo-tandartspraktijk: zie of we nu open zijn, de prijsklasse van elke behandeling, wat het ziekenfonds betaalt en vraag een afspraak aan.",
+    "treatmentsTitle": "Behandelingen en prijzen – Smile Studio",
+    "treatmentsDesc": "Elke behandeling met prijsklasse, duur en een schatting van wat je betaalt na terugbetaling.",
+    "teamTitle": "Onze tandartsen – Smile Studio",
+    "teamDesc": "Maak kennis met de tandartsen, hun werkdagen en de talen die ze spreken.",
+    "appointmentTitle": "Een afspraak aanvragen – Smile Studio",
+    "appointmentDesc": "Kies een behandeling, een dag en een dagdeel. De receptie bevestigt telefonisch of per e-mail."
+  },
+  "demoBanner": "Demowebsite – fictieve praktijk. Aanvragen zijn gratis in deze demo: niemand belt je op en er wordt geen e-mail verstuurd.",
+  "privacy": {
+    "title": "Privacyverklaring (plaatshouder)",
+    "p1": "Dit is een demowebsite. Vervang deze tekst door je echte privacyverklaring voordat je live gaat.",
+    "p2": "Een afspraakaanvraag bewaart je naam, e-mail, telefoon en de gekozen behandeling, dag en opmerking, enkel zodat de receptie kan antwoorden. Er worden geen medische gegevens gevraagd. Demogegevens worden gewist wanneer de demo wordt gereset.",
+    "p3": "Er worden geen cookies voor tracking gebruikt en er worden geen betaalgegevens verzameld."
+  },
+  "day": {
+    "1": "Maandag",
+    "2": "Dinsdag",
+    "3": "Woensdag",
+    "4": "Donderdag",
+    "5": "Vrijdag",
+    "6": "Zaterdag",
+    "7": "Zondag"
+  },
+  "open": {
+    "now": "Nu open",
+    "until": "tot {time}",
+    "closed": "Nu gesloten",
+    "next": "Opent {when}",
+    "today": "vandaag om {time}",
+    "on": "{day} om {time}",
+    "hoursTitle": "Openingsuren",
+    "hoursMonFri": "Maandag tot vrijdag: 08:00–12:30 en 13:30–18:00",
+    "hoursSat": "Zaterdag: 09:00–13:00",
+    "hoursClosed": "Gesloten op zondag, feestdagen en de hieronder aangekondigde sluitingsdagen.",
+    "closures": "Gesloten op"
+  },
+  "home": {
+    "kicker": "Tandartspraktijk · Mechelen",
+    "title": "Een rustig bezoek, een duidelijke prijs.",
+    "lead": "Zie vandaag of we open zijn, wat elke behandeling kost en wat het ziekenfonds betaalt. Vraag dan een dag aan die je tandarts past.",
+    "cta": "Afspraak aanvragen",
+    "ctaPrices": "Prijzen en terugbetaling",
+    "treatmentsTitle": "Populaire behandelingen",
+    "teamTitle": "Onze tandartsen",
+    "why1": "Eerlijke prijzen",
+    "why1d": "Een prijsklasse voor elke behandeling, voor je boekt.",
+    "why2": "Schatting terugbetaling",
+    "why2d": "Vul een leeftijd in en zie wat je waarschijnlijk zelf betaalt.",
+    "why3": "De juiste tandarts, de juiste dag",
+    "why3d": "Je kunt enkel dagen aanvragen waarop je tandarts werkt en wij open zijn."
+  },
+  "tr": {
+    "title": "Behandelingen en prijzen",
+    "lead": "Prijzen zijn klassen, btw inbegrepen. De eindprijs hangt af van wat we bij het bezoek vaststellen.",
+    "minutes": "ongeveer {n} minuten",
+    "priceRange": "{min} tot {max}",
+    "calcTitle": "Wat zou ik betalen?",
+    "calcLead": "Een fictieve set regels voor de demo, niet de echte nationale tarieven.",
+    "calcTreatment": "Behandeling",
+    "calcAge": "Leeftijd van de patiënt",
+    "calcFund": "Het ziekenfonds betaalt",
+    "calcYou": "Je betaalt ongeveer",
+    "calcInvalid": "Vul een leeftijd van 0 tot 110 in."
+  },
+  "cat": {
+    "PREVENTIVE": "Preventieve zorg",
+    "RESTORATIVE": "Herstellende zorg",
+    "ORTHO": "Orthodontie",
+    "COSMETIC": "Esthetisch",
+    "rule": {
+      "PREVENTIVE": "Onder 18: volledig terugbetaald. Vanaf 18: de helft, tot €30.",
+      "RESTORATIVE": "40% op elke leeftijd, tot €150.",
+      "ORTHO": "Onder 15: 60%, tot €400. Anders niet terugbetaald.",
+      "COSMETIC": "Nooit terugbetaald."
+    }
+  },
+  "tm": {
+    "title": "Onze tandartsen",
+    "lead": "Elke tandarts werkt op vaste dagen. Kies er een bij je aanvraag, of laat de receptie kiezen.",
+    "days": "Werkt op",
+    "languages": "Spreekt",
+    "accepting": "Neemt nieuwe patiënten aan",
+    "full": "Neemt geen nieuwe patiënten aan"
+  },
+  "lang": {
+    "en": "Engels",
+    "nl": "Nederlands",
+    "fr": "Frans"
+  },
+  "ap": {
+    "title": "Een afspraak aanvragen",
+    "lead": "Dit is een aanvraag: de receptie bevestigt het exacte uur telefonisch of per e-mail.",
+    "treatment": "Behandeling",
+    "dentist": "Tandarts",
+    "anyDentist": "Eender welke tandarts (de receptie kiest)",
+    "date": "Dag",
+    "dateNote": "Vanaf 2 dagen vooruit, tot 60 dagen. Gesloten op zondag, feestdagen en sluitingsdagen.",
+    "part": "Dagdeel",
+    "MORNING": "Voormiddag",
+    "AFTERNOON": "Namiddag (niet op zaterdag)",
+    "note": "Iets dat we moeten weten? (optioneel, geen medische details)",
+    "name": "Volledige naam",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "submit": "Aanvraag versturen",
+    "submitting": "Versturen…",
+    "privacy": "We gebruiken je gegevens enkel om op deze aanvraag te antwoorden. Schrijf geen medische details.",
+    "hp": "Laat dit veld leeg",
+    "thanksTitle": "Aanvraag ontvangen",
+    "thanksText": "Bedankt. De receptie bevestigt je afspraak telefonisch of per e-mail."
+  },
+  "aperr": {
+    "INVALID": "Controleer het formulier: behandeling, dag, naam, e-mail en telefoon.",
+    "BAD_DATE": "De praktijk is die dag gesloten, of het is te vroeg of te ver vooruit.",
+    "BAD_DAY_FOR_DENTIST": "Die tandarts werkt die dag niet. Kies een andere dag of laat de receptie kiezen.",
+    "NOT_ACCEPTING": "Die tandarts neemt momenteel geen nieuwe patiënten aan.",
+    "BAD_PART": "Op zaterdag zijn we enkel 's ochtends open.",
+    "DUPLICATE": "Je hebt al een openstaande aanvraag voor deze behandeling. De receptie neemt contact op.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "TOO_MANY": "Te veel aanvragen van dit e-mailadres vandaag. Probeer morgen opnieuw.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  }
+}

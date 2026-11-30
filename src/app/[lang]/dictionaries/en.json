@@ -1,0 +1,275 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "language": "Language",
+    "admin": "Staff login",
+    "treatments": "Treatments",
+    "team": "Our dentists",
+    "appointment": "Request an appointment",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy notice (placeholder)",
+    "demo": "Smile Studio is a portfolio demo. Dentists, prices and reimbursement rules are fictional."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "home": "Back to home"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalid": "Wrong email or password.",
+    "demoHint": "Demo accounts: owner@dentalshow.demo or reception@dentalshow.demo, password demo1234"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Your name",
+    "email": "Email",
+    "topic": "Topic",
+    "body": "Your message",
+    "bodyHint": "At least 10 characters.",
+    "hp": "Leave this field empty",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "privacy": "We keep your name, email and message only to answer you.",
+    "thanksTitle": "Thank you!",
+    "thanks": "Your message is in. We reply within two working days.",
+    "lead": "Questions about opening hours, new patients or an emergency. For an appointment use Request an appointment."
+  },
+  "conterr": {
+    "INVALID": "Please check the form: a name, a valid email, a topic and a message of at least 10 characters.",
+    "SPAM": "Your message looks like spam and was not sent.",
+    "TOO_MANY": "Too many messages from this email today.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "messages": "Messages",
+      "activity": "Activity",
+      "signOut": "Sign out",
+      "requests": "Requests",
+      "treatments": "Treatments",
+      "dentists": "Dentists",
+      "closures": "Closure days"
+    },
+    "forbidden": "You do not have access to this page.",
+    "done": "Saved.",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "open": "Open",
+    "empty": "Nothing here yet.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Mark handled",
+      "reopen": "Reopen"
+    },
+    "activity": {
+      "title": "Activity history"
+    },
+    "errors": {
+      "INVALID": "Please check the input.",
+      "NOT_FOUND": "That item does not exist.",
+      "DUPLICATE": "That already exists.",
+      "SPAM": "Rejected as spam.",
+      "TOO_MANY": "Too many requests.",
+      "BAD_STATE": "That is not possible in the current state.",
+      "FORBIDDEN": "You are not allowed to do that.",
+      "PAST": "That day is in the past.",
+      "BAD_DATE": "That day is not possible."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "new": "New requests",
+      "contacted": "Contacted",
+      "booked": "Booked",
+      "dentists": "Dentists taking patients",
+      "closures": "Upcoming closure days"
+    },
+    "rq": {
+      "title": "Appointment requests",
+      "status": {
+        "NEW": "New",
+        "CONTACTED": "Contacted",
+        "BOOKED": "Booked",
+        "DECLINED": "Declined"
+      },
+      "to": {
+        "CONTACTED": "Mark contacted",
+        "BOOKED": "Mark booked",
+        "DECLINED": "Decline"
+      },
+      "statusLabel": "Status",
+      "any": "any dentist"
+    },
+    "tm": {
+      "title": "Treatments",
+      "new": "Add a treatment",
+      "nameEn": "Name (English)",
+      "nameNl": "Name (Dutch)",
+      "nameFr": "Name (French)",
+      "descEn": "Description (English)",
+      "descNl": "Description (Dutch)",
+      "descFr": "Description (French)",
+      "category": "Reimbursement category",
+      "min": "Price from (EUR)",
+      "max": "Price up to (EUR)",
+      "minutes": "Minutes",
+      "active": "On the list"
+    },
+    "dn": {
+      "title": "Dentists",
+      "new": "Add a dentist",
+      "name": "Name",
+      "roleEn": "Role (English)",
+      "roleNl": "Role (Dutch)",
+      "roleFr": "Role (French)",
+      "bioEn": "Bio (English)",
+      "bioNl": "Bio (Dutch)",
+      "bioFr": "Bio (French)",
+      "weekdays": "Works on",
+      "languages": "Speaks",
+      "accepting": "Taking new patients",
+      "active": "Works here"
+    },
+    "cl": {
+      "title": "Closure days",
+      "lead": "Sundays and Belgian public holidays are closed automatically. Add other closed days here.",
+      "date": "Date",
+      "reason": "Reason",
+      "add": "Add closure day",
+      "remove": "Remove",
+      "affected": "Closure day added. {n} open request(s) were for that day and need another day."
+    }
+  },
+  "meta": {
+    "homeTitle": "Smile Studio – dental clinic in Mechelen",
+    "homeDesc": "Demo dental clinic: see if we are open right now, the price range of every treatment, what the health fund pays and request an appointment.",
+    "treatmentsTitle": "Treatments and prices – Smile Studio",
+    "treatmentsDesc": "Every treatment with its price range, duration and an estimate of what you pay after reimbursement.",
+    "teamTitle": "Our dentists – Smile Studio",
+    "teamDesc": "Meet the dentists, the days they work and the languages they speak.",
+    "appointmentTitle": "Request an appointment – Smile Studio",
+    "appointmentDesc": "Pick a treatment, a day and a part of the day. Reception confirms by phone or email."
+  },
+  "demoBanner": "Demo website – fictional clinic. Requests are free in this demo: nobody will call you and no email is sent.",
+  "privacy": {
+    "title": "Privacy notice (placeholder)",
+    "p1": "This is a demo website. Replace this text with your real privacy notice before going live.",
+    "p2": "An appointment request stores your name, email, phone and the treatment, day and note you chose, only so reception can answer it. No medical data is asked. Demo data is wiped when the demo is reset.",
+    "p3": "No cookies are used for tracking and no payment details are collected."
+  },
+  "day": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday",
+    "7": "Sunday"
+  },
+  "open": {
+    "now": "Open now",
+    "until": "until {time}",
+    "closed": "Closed now",
+    "next": "Opens {when}",
+    "today": "today at {time}",
+    "on": "{day} at {time}",
+    "hoursTitle": "Opening hours",
+    "hoursMonFri": "Monday to Friday: 08:00–12:30 and 13:30–18:00",
+    "hoursSat": "Saturday: 09:00–13:00",
+    "hoursClosed": "Closed on Sundays, public holidays and the closure days announced below.",
+    "closures": "Closed on"
+  },
+  "home": {
+    "kicker": "Dental clinic · Mechelen",
+    "title": "A calm visit, a clear price.",
+    "lead": "See today whether we are open, what each treatment costs and what the health fund pays. Then request a day that suits your dentist.",
+    "cta": "Request an appointment",
+    "ctaPrices": "Prices and reimbursement",
+    "treatmentsTitle": "Popular treatments",
+    "teamTitle": "Our dentists",
+    "why1": "Honest prices",
+    "why1d": "A price range for every treatment, before you book.",
+    "why2": "Reimbursement estimate",
+    "why2d": "Fill in an age and see what you probably pay yourself.",
+    "why3": "The right dentist, the right day",
+    "why3d": "You can only request days your dentist works and we are open."
+  },
+  "tr": {
+    "title": "Treatments and prices",
+    "lead": "Prices are ranges, VAT included. The final price depends on what we find at the visit.",
+    "minutes": "about {n} minutes",
+    "priceRange": "{min} to {max}",
+    "calcTitle": "What would I pay?",
+    "calcLead": "A fictional demo rule set, not the real national rates.",
+    "calcTreatment": "Treatment",
+    "calcAge": "Patient's age",
+    "calcFund": "The health fund pays",
+    "calcYou": "You pay about",
+    "calcInvalid": "Enter an age from 0 to 110."
+  },
+  "cat": {
+    "PREVENTIVE": "Preventive care",
+    "RESTORATIVE": "Restorative care",
+    "ORTHO": "Orthodontics",
+    "COSMETIC": "Cosmetic",
+    "rule": {
+      "PREVENTIVE": "Under 18: fully reimbursed. 18 and over: half, up to €30.",
+      "RESTORATIVE": "40% at any age, up to €150.",
+      "ORTHO": "Under 15: 60%, up to €400. Otherwise not reimbursed.",
+      "COSMETIC": "Never reimbursed."
+    }
+  },
+  "tm": {
+    "title": "Our dentists",
+    "lead": "Every dentist works on fixed days. Pick one when you request an appointment, or let reception choose.",
+    "days": "Works on",
+    "languages": "Speaks",
+    "accepting": "Taking new patients",
+    "full": "Not taking new patients"
+  },
+  "lang": {
+    "en": "English",
+    "nl": "Dutch",
+    "fr": "French"
+  },
+  "ap": {
+    "title": "Request an appointment",
+    "lead": "This is a request: reception confirms the exact time by phone or email.",
+    "treatment": "Treatment",
+    "dentist": "Dentist",
+    "anyDentist": "Any dentist (reception chooses)",
+    "date": "Day",
+    "dateNote": "From 2 days ahead, up to 60 days. Closed on Sundays, holidays and closure days.",
+    "part": "Part of the day",
+    "MORNING": "Morning",
+    "AFTERNOON": "Afternoon (not on Saturdays)",
+    "note": "Anything we should know? (optional, no medical details)",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "submit": "Send request",
+    "submitting": "Sending…",
+    "privacy": "We only use your details to answer this request. Please do not write medical details.",
+    "hp": "Leave this field empty",
+    "thanksTitle": "Request received",
+    "thanksText": "Thank you. Reception will confirm your appointment by phone or email."
+  },
+  "aperr": {
+    "INVALID": "Please check the form: treatment, day, name, email and phone.",
+    "BAD_DATE": "The clinic is closed that day, or it is too soon or too far ahead.",
+    "BAD_DAY_FOR_DENTIST": "That dentist does not work on that day. Pick another day or let reception choose.",
+    "NOT_ACCEPTING": "That dentist is not taking new patients right now.",
+    "BAD_PART": "Saturdays are open in the morning only.",
+    "DUPLICATE": "You already have an open request for this treatment. Reception will contact you.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "TOO_MANY": "Too many requests from this email today. Try again tomorrow.",
+    "generic": "Something went wrong. Please try again."
+  }
+}

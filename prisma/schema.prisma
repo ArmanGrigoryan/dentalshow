@@ -1,0 +1,120 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---- Shell models (keep): users, contact messages, activity log. Add the domain models below and extend Role if needed. ----
+enum Role {
+  OWNER
+  STAFF
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  role         Role     @default(STAFF)
+  createdAt    DateTime @default(now())
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  messageNo Int      @unique @default(autoincrement())
+  name      String
+  email     String
+  topic     String
+  body      String
+  handled   Boolean  @default(false)
+  locale    String   @default("en")
+  createdAt DateTime @default(now())
+}
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  actor     String
+  action    String
+  entity    String
+  entityId  String?
+  detail    String?
+  createdAt DateTime @default(now())
+}
+
+// ---- Dental clinic domain ----
+enum TreatmentCategory {
+  PREVENTIVE
+  RESTORATIVE
+  ORTHO
+  COSMETIC
+}
+
+enum RequestStatus {
+  NEW
+  CONTACTED
+  BOOKED
+  DECLINED
+}
+
+model Dentist {
+  id        String    @id @default(cuid())
+  name      String
+  roleEn    String
+  roleNl    String
+  roleFr    String
+  bioEn     String
+  bioNl     String
+  bioFr     String
+  weekdays  Int[]
+  languages String[]
+  accepting Boolean   @default(true)
+  active    Boolean   @default(true)
+  requests  Request[]
+}
+
+model Treatment {
+  id         String            @id @default(cuid())
+  nameEn     String
+  nameNl     String
+  nameFr     String
+  descEn     String
+  descNl     String
+  descFr     String
+  category   TreatmentCategory
+  minCents   Int
+  maxCents   Int
+  minutes    Int
+  active     Boolean           @default(true)
+  position   Int               @default(0)
+  requests   Request[]
+}
+
+/// A day the clinic is closed on top of Sundays and public holidays (training day, holiday...).
+model Closure {
+  id     String   @id @default(cuid())
+  date   DateTime @unique @db.Date
+  reason String
+}
+
+model Request {
+  id          String        @id @default(cuid())
+  reqNo       Int           @unique @default(autoincrement())
+  name        String
+  email       String
+  phone       String
+  treatmentId String
+  treatment   Treatment     @relation(fields: [treatmentId], references: [id], onDelete: Cascade)
+  dentistId   String?
+  dentist     Dentist?      @relation(fields: [dentistId], references: [id], onDelete: SetNull)
+  day         DateTime      @db.Date
+  part        String
+  note        String?
+  status      RequestStatus @default(NEW)
+  locale      String        @default("en")
+  createdAt   DateTime      @default(now())
+
+  @@index([status, createdAt])
+}
